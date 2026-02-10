@@ -57,6 +57,8 @@ def combine_episode(episode_prefix, input_dir="Output", output_dir="Completed_EP
         with open(scene_file, "r", encoding="utf-8") as f:
             content = f.read().strip()
             content = content.replace("*", "")
+            content = content.replace(")", "」")
+            content = content.replace("(", "「")
 
             # Add separator before each scene (except the first one)
             if i > 0:
